@@ -1,0 +1,374 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <meta name="description" content="Muhammad Abdullah — Software Developer focused on AI Automation, intelligent workflows, and practical applications." />
+  <title>Muhammad Abdullah — Software &amp; AI Automation</title>
+  <link rel="stylesheet" href="styles.css" />
+</head>
+<body>
+  <div class="grid-backdrop" aria-hidden="true"></div>
+
+  <!-- Navigation -->
+  <header class="topbar" id="topbar">
+    <div class="container nav-bar">
+      <a href="#home" class="brand" aria-label="Muhammad Abdullah Home">
+        <span class="monogram">MA</span>
+        <span class="brand-name">Muhammad Abdullah</span>
+      </a>
+
+      <button
+        type="button"
+        class="menu-btn"
+        id="menuBtn"
+        aria-expanded="false"
+        aria-controls="navDrawer"
+        aria-label="Toggle navigation menu"
+      >
+        <span></span>
+        <span></span>
+        <span></span>
+      </button>
+
+      <nav class="nav-drawer" id="navDrawer" aria-label="Primary Navigation">
+        <ul class="nav-list">
+          <li><a href="#home" class="nav-item active" data-target="home">Home</a></li>
+          <li><a href="#about" class="nav-item" data-target="about">About</a></li>
+          <li><a href="#projects" class="nav-item" data-target="projects">Projects</a></li>
+          <li><a href="#automation" class="nav-item" data-target="automation">Automation</a></li>
+          <li><a href="#skills" class="nav-item" data-target="skills">Skills</a></li>
+          <li><a href="#contact" class="nav-item" data-target="contact">Contact</a></li>
+        </ul>
+        <a href="cv.html" class="btn btn-ghost btn-compact">CV Page</a>
+      </nav>
+    </div>
+  </header>
+
+  <main>
+    <!-- Hero Section -->
+    <section class="section hero" id="home">
+      <div class="container hero-layout">
+        <div class="hero-copy reveal">
+          <div class="focus-tag">
+            <span class="pulse" aria-hidden="true"></span>
+            <span id="heroStatus">AI AUTOMATION — INTERNSHIPS &amp; WORK</span>
+          </div>
+
+          <p class="hero-person" id="heroIdentity">Muhammad Abdullah — Developer, Software Builder &amp; AI Automation Focus</p>
+
+          <h1 class="hero-headline" id="heroHeadline">
+            Building Software.<br />
+            Exploring Intelligence.<br />
+            <span class="accent-purple">Moving Beyond the Ordinary.</span>
+          </h1>
+
+          <p class="hero-subtext" id="heroSubtext">
+            I build practical software and focus on AI Automation — connecting workflows, logic, data, and tools into useful systems. Open to AI Automation internships, entry-level roles, and collaborative work.
+          </p>
+
+          <div class="hero-actions">
+            <a href="#projects" class="btn btn-primary">Explore Projects</a>
+            <a href="cv.html" class="btn btn-secondary">Check CV</a>
+            <a href="#contact" class="btn btn-ghost">Contact &amp; Work</a>
+          </div>
+
+          <div class="hero-tracks">
+            <div class="track-box">
+              <span class="track-label">PRIMARY DIRECTION</span>
+              <span class="track-value">AI Automation &amp; Intelligent Workflows</span>
+            </div>
+            <div class="track-box">
+              <span class="track-label">SOFTWARE FOUNDATION</span>
+              <span class="track-value">Android, Web &amp; Application Logic</span>
+            </div>
+          </div>
+        </div>
+
+        <div class="hero-panel reveal">
+          <!-- Profile Photo Slot (REPLACE PHOTO: Add your image at assets/profile.jpg) -->
+          <div class="photo-card">
+            <div class="photo-frame" id="profileFrame">
+              <img
+                src="assets/profile.jpg"
+                alt="Muhammad Abdullah"
+                class="photo-img"
+                onerror="this.parentElement.classList.add('missing-img')"
+              />
+              <div class="photo-placeholder" aria-hidden="true">
+                <span class="placeholder-code">MA</span>
+                <span class="placeholder-path">assets/profile.jpg</span>
+              </div>
+            </div>
+            <div class="photo-meta">
+              <span class="code-line">PROFILE // M.ABDULLAH</span>
+              <span class="code-line accent-purple">AI.AUTOMATION</span>
+            </div>
+          </div>
+
+          <!-- Workflow Architecture Diagram -->
+          <div class="arch-card" aria-label="System workflow diagram">
+            <div class="arch-top">
+              <span class="code-line">workflow_model.json</span>
+              <span class="code-line accent-cyan">ILLUSTRATIVE</span>
+            </div>
+
+            <div class="arch-flow">
+              <div class="flow-node">
+                <span class="node-k">01</span>
+                <span class="node-v">Trigger</span>
+              </div>
+              <span class="flow-arrow" aria-hidden="true">&rarr;</span>
+              <div class="flow-node">
+                <span class="node-k">02</span>
+                <span class="node-v">Process</span>
+              </div>
+              <span class="flow-arrow" aria-hidden="true">&rarr;</span>
+              <div class="flow-node highlight-node">
+                <span class="node-k">03</span>
+                <span class="node-v">AI</span>
+              </div>
+              <span class="flow-arrow" aria-hidden="true">&rarr;</span>
+              <div class="flow-node">
+                <span class="node-k">04</span>
+                <span class="node-v">Action</span>
+              </div>
+            </div>
+
+            <div class="arch-log">
+              <span class="prompt">&gt;</span>
+              <span id="archStatusLine">Connecting application logic with automated workflows</span>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- About Section -->
+    <section class="section section-surface" id="about">
+      <div class="container">
+        <div class="section-head reveal">
+          <span class="eyebrow">01 // ABOUT</span>
+          <h2>Software Foundation &amp; AI Automation Direction</h2>
+        </div>
+
+        <div class="about-layout">
+          <div class="about-body reveal" id="aboutParagraphs">
+            <p class="about-lead">
+              I build practical software applications and focus on AI Automation — turning ideas into working systems while examining how tools, data, and logic connect.
+            </p>
+            <p>
+              My software projects cover mobile interfaces, real-time databases, assistant concepts, and client applications. Building them directly gives me a clear grasp of structure, state, and practical problem-solving.
+            </p>
+            <p>
+              My primary direction is AI Automation and intelligent workflows. I am looking for internships, entry-level roles, and practical work where I can build and refine automated workflows, connected tools, and AI-assisted processes.
+            </p>
+          </div>
+
+          <div class="about-card reveal">
+            <div class="card-top">
+              <span class="code-line accent-purple">FOCUS &amp; TARGETS</span>
+              <span class="code-line">JSON DRIVEN</span>
+            </div>
+            <dl class="about-specs" id="aboutSpecs"></dl>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Projects Section -->
+    <section class="section" id="projects">
+      <div class="container">
+        <div class="section-head reveal">
+          <span class="eyebrow">02 // PROJECTS</span>
+          <h2>Built Software &amp; Interfaces</h2>
+          <p class="section-lead">
+            All project details, features, and repository links are visible directly without hidden drawers or extra clicks.
+          </p>
+        </div>
+
+        <div class="projects-list" id="projectsContainer"></div>
+      </div>
+    </section>
+
+    <!-- AI Automation Primary Direction -->
+    <section class="section section-surface automation-section" id="automation">
+      <div class="container">
+        <div class="section-head reveal">
+          <span class="eyebrow">03 // PRIMARY DIRECTION</span>
+          <h2 class="display-lg">
+            From Applications<br />
+            <span class="accent-purple">to Intelligent Workflows.</span>
+          </h2>
+          <p class="section-lead">
+            My focus is moving toward intelligent automation — exploring how AI, logic, data, and connected tools can work together to build more useful systems.
+          </p>
+        </div>
+
+        <!-- Interactive Workflow Concept -->
+        <div class="workflow-box reveal">
+          <div class="workflow-toolbar">
+            <div>
+              <span class="code-line accent-purple">ILLUSTRATIVE WORKFLOW ARCHITECTURE</span>
+              <span class="code-line muted"> // Select any stage to view details</span>
+            </div>
+            <button type="button" class="btn btn-secondary btn-compact" id="nextStageBtn">
+              Next Stage &rarr;
+            </button>
+          </div>
+
+          <div class="stage-tabs" id="stageTabs" role="tablist" aria-label="Workflow stages"></div>
+
+          <div class="stage-detail" id="stageDetail" role="tabpanel">
+            <div class="detail-head">
+              <span class="code-line accent-purple" id="detailCode">STAGE 01 // TRIGGER</span>
+              <span class="code-line muted">ILLUSTRATIVE CONCEPT</span>
+            </div>
+            <p id="detailText"></p>
+          </div>
+
+          <!-- Optional diagram asset slot: assets/automation.png -->
+          <div class="optional-diagram" id="automationDiagramBox">
+            <img
+              src="assets/automation.png"
+              alt="Automation workflow diagram"
+              class="diagram-img"
+              onerror="this.parentElement.style.display='none'"
+            />
+          </div>
+        </div>
+
+        <!-- Automation Focus -->
+        <div class="automation-focus reveal">
+          <div class="sub-head">
+            <h3>Automation Focus</h3>
+            <span class="code-line muted">CORE SYSTEM AREAS</span>
+          </div>
+          <div class="focus-cards" id="automationFocusGrid"></div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Skills Section -->
+    <section class="section" id="skills">
+      <div class="container">
+        <div class="section-head reveal">
+          <span class="eyebrow">04 // SKILLS</span>
+          <h2>Technical Categories</h2>
+          <p class="section-lead">
+            Clear breakdown across software development, Android development, AI and automation focus, and tools.
+          </p>
+        </div>
+
+        <div class="skills-grid" id="skillsGrid"></div>
+      </div>
+    </section>
+
+    <!-- Development Journey -->
+    <section class="section section-surface" id="journey">
+      <div class="container">
+        <div class="section-head reveal">
+          <span class="eyebrow">05 // JOURNEY</span>
+          <h2>Built Through Practice.</h2>
+          <p class="section-lead">
+            Steady progression across software building, Android applications, assistant concepts, and workflow automation.
+          </p>
+        </div>
+
+        <div class="journey-list" id="journeyList"></div>
+      </div>
+    </section>
+
+    <!-- GitHub & CV Section -->
+    <section class="section" id="cv">
+      <div class="container">
+        <div class="dual-grid">
+          <!-- GitHub -->
+          <div class="info-card reveal">
+            <div class="card-top">
+              <span class="code-line accent-purple">GITHUB</span>
+              <span class="code-line">REPOSITORIES</span>
+            </div>
+            <h3>GitHub Profile</h3>
+            <p class="handle-text" id="githubHandle">muhammadabdullah5052005-hu</p>
+            <p class="card-copy">
+              Open the GitHub profile or jump straight to repositories to review code and project structure.
+            </p>
+            <div class="card-actions">
+              <a
+                href="https://github.com/muhammadabdullah5052005-hu"
+                target="_blank"
+                rel="noopener noreferrer"
+                class="btn btn-primary"
+                id="githubProfileLink"
+              >
+                View GitHub Profile
+              </a>
+              <a
+                href="https://github.com/muhammadabdullah5052005-hu?tab=repositories"
+                target="_blank"
+                rel="noopener noreferrer"
+                class="btn btn-secondary"
+                id="githubReposLink"
+              >
+                Explore Repositories
+              </a>
+            </div>
+          </div>
+
+          <!-- CV -->
+          <div class="info-card reveal">
+            <div class="card-top">
+              <span class="code-line accent-cyan">CURRICULUM VITAE</span>
+              <span class="code-line">CV.HTML &amp; PDF</span>
+            </div>
+            <h3>CV Viewer &amp; Download</h3>
+            <p class="handle-text">cv.html &amp; Muhammad-Abdullah-CV.pdf</p>
+            <p class="card-copy">
+              Open the dedicated CV page to inspect your CV directly, open the PDF in a new tab, or download Muhammad-Abdullah-CV.pdf.
+            </p>
+            <div class="card-actions">
+              <a href="cv.html" class="btn btn-primary">Open CV Page</a>
+              <a href="Muhammad-Abdullah-CV.pdf" target="_blank" class="btn btn-secondary">View PDF</a>
+              <a href="Muhammad-Abdullah-CV.pdf" download="Muhammad-Abdullah-CV.pdf" class="btn btn-ghost">Download PDF</a>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Contact Section -->
+    <section class="section section-surface" id="contact">
+      <div class="container">
+        <div class="section-head reveal">
+          <span class="eyebrow">06 // CONTACT</span>
+          <h2>Direct Contact for Internships &amp; Work</h2>
+          <p class="section-lead">
+            Available for AI Automation internships, entry-level roles, and practical software or automation work. Contact directly below.
+          </p>
+        </div>
+
+        <div class="contact-grid" id="contactGrid"></div>
+      </div>
+    </section>
+  </main>
+
+  <footer class="footer">
+    <div class="container footer-row">
+      <div class="footer-brand">
+        <span class="monogram monogram-sm">MA</span>
+        <span>Muhammad Abdullah — HTML5, CSS3, JSON &amp; JavaScript</span>
+      </div>
+      <div class="footer-controls">
+        <a href="cv.html">CV Page</a>
+        <a href="https://github.com/muhammadabdullah5052005-hu" target="_blank" rel="noopener noreferrer">GitHub</a>
+        <button type="button" class="top-btn" id="backToTopBtn" aria-label="Back to top">Top &uarr;</button>
+      </div>
+    </div>
+  </footer>
+
+  <div class="toast" id="copyToast" role="status" aria-live="polite"></div>
+
+  <script src="script.js"></script>
+</body>
+</html>
