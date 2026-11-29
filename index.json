@@ -1,0 +1,292 @@
+{
+  "profile": {
+    "name": "Muhammad Abdullah",
+    "headline": "Engineering Software. Exploring Intelligent Systems.",
+    "intro": "BS Information Engineering Technology student at MUST, building Android applications in Kotlin and Firebase, and expanding into AI automation with n8n and intelligent workflow design.",
+    "positioning": [
+      "Software Development",
+      "Android Applications",
+      "AI Automation"
+    ],
+    "heroMeta": [
+      { "label": "Role", "value": "Software Development Student" },
+      { "label": "Foundation", "value": "Android Application Development" },
+      { "label": "Direction", "value": "AI Automation" },
+      { "label": "Education", "value": "BS Information Engineering Technology, MUST" }
+    ]
+  },
+  "contact": {
+    "intro": "Open to conversations about internships, software projects and AI automation work.",
+    "email": "muhammadabdullah5052005@gmail.com",
+    "phone": "+923448880854",
+    "phoneDisplay": "+92 344 888 0854",
+    "github": "https://github.com/muhammadabdullah5052005-hu",
+    "cv": "cv.html"
+  },
+  "about": {
+    "sections": [
+      {
+        "heading": "Background",
+        "paragraphs": [
+          "I am a student of BS Information Engineering Technology at Mirpur University of Science and Technology (MUST), Mirpur, Azad Kashmir. My degree runs from 2023 to an expected graduation in 2027.",
+          "My studies give me the engineering fundamentals. My own projects are where I practise turning those fundamentals into working software."
+        ]
+      },
+      {
+        "heading": "Software and Android development",
+        "paragraphs": [
+          "My main practical experience comes from Android Studio. I build Android applications with Kotlin, XML layouts and Firebase, and I use Firebase Authentication and the Firebase Realtime Database for sign-in and data storage.",
+          "My most important project is Blood App, an Android blood donation application developed as my university final-year project. It is still in development, and I am still learning Android as I build it."
+        ]
+      },
+      {
+        "heading": "AI automation direction",
+        "paragraphs": [
+          "I am developing practical knowledge of AI automation. I am learning n8n and workflow automation, including how workflows are connected, how conditions control them, and how AI agents can be added to them.",
+          "This is an expanding direction that grows on top of my software development work. My n8n work so far is practice and learning, not client work."
+        ]
+      },
+      {
+        "heading": "How I work",
+        "paragraphs": [
+          "I learn by building real projects and fixing the problems that appear. I break each project into small phases, test each step, and correct errors one at a time before adding more features.",
+          "I am looking for an AI Automation Internship where I can apply my software foundation, learn from experienced engineers and keep improving."
+        ]
+      }
+    ],
+    "facts": [
+      { "label": "Degree", "value": "BS Information Engineering Technology" },
+      { "label": "University", "value": "Mirpur University of Science and Technology (MUST)" },
+      { "label": "Study period", "value": "2023 to 2027 (expected)" },
+      { "label": "Location", "value": "Mirpur, Azad Kashmir, Pakistan" },
+      { "label": "Main platform", "value": "Android (Kotlin and XML)" },
+      { "label": "Looking for", "value": "AI Automation Internship" }
+    ]
+  },
+  "skills": {
+    "intro": "Levels describe where I honestly am today. They are labels, not scores, and I update them as I learn.",
+    "categories": [
+      {
+        "title": "Programming and Development",
+        "description": "Core programming languages and fundamentals.",
+        "items": [
+          { "name": "Kotlin", "level": "developing" },
+          { "name": "Python", "level": "developing" },
+          { "name": "Programming fundamentals", "level": "developing" }
+        ]
+      },
+      {
+        "title": "Android Application Development",
+        "description": "Building native Android apps in Android Studio.",
+        "items": [
+          { "name": "Android Studio", "level": "working" },
+          { "name": "Kotlin for Android", "level": "developing" },
+          { "name": "XML layouts (Android Views)", "level": "developing" }
+        ]
+      },
+      {
+        "title": "Web Technologies",
+        "description": "Front-end basics for web pages.",
+        "items": [
+          { "name": "HTML", "level": "developing" },
+          { "name": "CSS", "level": "developing" },
+          { "name": "JavaScript", "level": "familiarity" }
+        ]
+      },
+      {
+        "title": "AI and Automation",
+        "description": "Learning to design automated, AI-assisted workflows.",
+        "items": [
+          { "name": "n8n workflow automation", "level": "developing" },
+          { "name": "AI workflow concepts", "level": "developing" },
+          { "name": "Data processing", "level": "familiarity" }
+        ]
+      },
+      {
+        "title": "Backend and Database",
+        "description": "Cloud services used by my Android projects.",
+        "items": [
+          { "name": "Firebase Authentication", "level": "developing" },
+          { "name": "Firebase Realtime Database", "level": "developing" },
+          { "name": "JSON", "level": "working" }
+        ]
+      },
+      {
+        "title": "Development Tools",
+        "description": "Tools I use to build and share projects.",
+        "items": [
+          { "name": "Android Studio", "level": "working" },
+          { "name": "Git", "level": "familiarity" },
+          { "name": "GitHub", "level": "familiarity" }
+        ]
+      }
+    ]
+  },
+  "projects": {
+    "intro": "Projects are ordered by how much real development they show. Each status shows what is finished and what is still in progress.",
+    "items": [
+      {
+        "id": "blood-app",
+        "title": "Blood App",
+        "category": "Android Application",
+        "status": "in-progress",
+        "featured": true,
+        "summary": "An Android blood donation application that connects donors with people who need blood, built with Kotlin and Firebase.",
+        "description": [
+          "Blood App is an Android application built in Android Studio with Kotlin, XML Views and the Firebase Realtime Database. It helps people register as blood donors, find donors by blood group, and make blood requests.",
+          "It is my university final-year project, and I am still developing it."
+        ],
+        "stack": [
+          "Kotlin",
+          "XML Android Views",
+          "Android Studio",
+          "Firebase Authentication",
+          "Firebase Realtime Database"
+        ],
+        "features": [
+          { "text": "User authentication (register and sign in)", "status": "in-progress" },
+          { "text": "Donor registration", "status": "in-progress" },
+          { "text": "Donor availability", "status": "in-progress" },
+          { "text": "Blood group filtering", "status": "in-progress" },
+          { "text": "Finding donors", "status": "in-progress" },
+          { "text": "Blood requests", "status": "in-progress" },
+          { "text": "Donor details", "status": "in-progress" },
+          { "text": "Request history", "status": "in-progress" }
+        ],
+        "notes": "Built as a university final-year project. Feature statuses show current development progress.",
+        "github": "",
+        "demo": ""
+      },
+      {
+        "id": "jarvis-ai-assistant",
+        "title": "Jarvis AI Assistant",
+        "category": "Intelligent Software",
+        "status": "in-progress",
+        "featured": false,
+        "summary": "A personal assistant project inspired by futuristic AI assistants, exploring conversation, voice and AI-powered responses.",
+        "description": [
+          "Jarvis is a personal assistant project where I explore how conversation, voice interaction and AI-generated answers can work together in one assistant interface.",
+          "It is an ongoing learning project. The feature list below separates what I plan to build from what is already working."
+        ],
+        "stack": [],
+        "features": [
+          { "text": "Conversational interaction", "status": "planned" },
+          { "text": "Voice interaction", "status": "planned" },
+          { "text": "AI-powered responses", "status": "planned" },
+          { "text": "Search integration", "status": "planned" },
+          { "text": "Assistant interface", "status": "planned" }
+        ],
+        "notes": "",
+        "github": "",
+        "demo": ""
+      },
+      {
+        "id": "weather-application",
+        "title": "Weather Application",
+        "category": "Software Project",
+        "status": "in-progress",
+        "featured": false,
+        "summary": "A weather-related software project.",
+        "description": [
+          "A weather application project. Its detailed description, technology stack and features will be added here after I review the project files."
+        ],
+        "stack": [],
+        "features": [],
+        "notes": "",
+        "github": "",
+        "demo": ""
+      },
+      {
+        "id": "ai-automation-practice",
+        "title": "AI Automation Practice",
+        "category": "Learning Projects",
+        "status": "in-progress",
+        "featured": false,
+        "summary": "Practice workflows in n8n covering workflow logic, conditional automation, data processing and AI agent concepts.",
+        "description": [
+          "A collection of practice experiments where I learn how to design automated workflows in n8n. I use them to understand triggers, conditions, data handling and how an AI agent can be placed inside a workflow.",
+          "These are learning exercises, not client or commercial solutions."
+        ],
+        "stack": [
+          "n8n",
+          "Workflow logic",
+          "Conditional automation",
+          "Data processing",
+          "AI agent concepts"
+        ],
+        "features": [
+          { "text": "Workflow logic and conditional automation", "status": "in-progress" },
+          { "text": "Data processing inside workflows", "status": "in-progress" },
+          { "text": "AI agent concepts", "status": "in-progress" },
+          { "text": "WhatsApp message automation (n8n with an AI agent)", "status": "planned" },
+          { "text": "Business process automation scenarios", "status": "planned" }
+        ],
+        "notes": "",
+        "github": "",
+        "demo": ""
+      }
+    ]
+  },
+  "education": [
+    {
+      "degree": "BS Information Engineering Technology",
+      "institution": "Mirpur University of Science and Technology (MUST), Mirpur, Azad Kashmir",
+      "period": "2023 to 2027 (expected)",
+      "cgpa": "",
+      "notes": ""
+    }
+  ],
+  "journey": {
+    "intro": "A record of where my development work stands, from my degree to my current projects. Entries without a date have no confirmed date yet.",
+    "milestones": [
+      {
+        "id": "started-degree",
+        "date": "2023",
+        "title": "Started BS Information Engineering Technology",
+        "text": "Began my degree at Mirpur University of Science and Technology, building the engineering and programming foundation.",
+        "status": "complete",
+        "tags": ["Education", "MUST"]
+      },
+      {
+        "id": "android-development",
+        "date": "",
+        "title": "Android development with Kotlin and Firebase",
+        "text": "Learning to build Android applications in Android Studio using Kotlin, XML layouts and Firebase.",
+        "status": "in-progress",
+        "tags": ["Android", "Kotlin", "Firebase"]
+      },
+      {
+        "id": "blood-app-project",
+        "date": "",
+        "title": "Blood App final-year project",
+        "text": "Developing a blood donation application with donor registration, donor search by blood group, blood requests and request history.",
+        "status": "in-progress",
+        "tags": ["Blood App", "Final-year project"]
+      },
+      {
+        "id": "ai-automation-learning",
+        "date": "",
+        "title": "Learning n8n and AI automation",
+        "text": "Practising workflow automation in n8n, including conditions, data processing and AI agent concepts.",
+        "status": "in-progress",
+        "tags": ["n8n", "AI Automation"]
+      },
+      {
+        "id": "portfolio-website",
+        "date": "",
+        "title": "Building this portfolio",
+        "text": "Designing and building this portfolio with HTML, CSS and JavaScript, with its content kept in one JSON file.",
+        "status": "in-progress",
+        "tags": ["HTML", "CSS", "JavaScript", "JSON"]
+      },
+      {
+        "id": "graduation",
+        "date": "2027 (expected)",
+        "title": "Expected graduation",
+        "text": "Planned completion of the BS Information Engineering Technology degree.",
+        "status": "planned",
+        "tags": ["Education"]
+      }
+    ]
+  }
+}
