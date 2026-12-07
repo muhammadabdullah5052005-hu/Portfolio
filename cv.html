@@ -1,0 +1,132 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Muhammad Abdullah – CV</title>
+<style>
+  /* Page is US Letter (612pt x 792pt) – same size as the PDF.
+     Every block is placed with an exact "top" value measured from the PDF. */
+  :root {
+    --navy:#0f2240; --blue:#2f6bc0; --body:#1a202c;
+    --gray:#4a5568; --side:#e6ecf5; --rule:#3c5478;
+  }
+  * { margin:0; padding:0; box-sizing:border-box; }
+  html { background:#d9dee7; }
+  body { font-family:"Liberation Sans", Arial, Helvetica, sans-serif; font-kerning:none; text-rendering:geometricPrecision; }
+
+  .page {
+    position:relative; width:612pt; height:792pt; margin:16px auto;
+    background:#fff; overflow:hidden; box-shadow:0 4px 20px rgba(0,0,0,.2);
+    zoom:var(--s,1);
+  }
+  .sidebar-bg { position:absolute; left:0; top:0; width:202.5pt; height:792pt; background:var(--navy); }
+  .top-bar    { position:absolute; left:202.5pt; top:0; width:358.1pt; height:3.9pt; background:var(--blue); }
+
+  .photo-ring {
+    position:absolute; left:41.91pt; top:57.55pt; width:118.66pt; height:118.66pt;
+    border-radius:50%; background:var(--blue); padding:4.71pt;
+  }
+  .photo-ring img { display:block; width:100%; height:100%; border-radius:50%; object-fit:cover; }
+
+  /* every text block is absolutely placed */
+  .t { position:absolute; white-space:nowrap; }
+  .sidebar .t, .sidebar h3 { left:20.7pt; }
+  .main .t, .main h2 { left:230.7pt; }
+
+  /* sidebar */
+  .w   { color:#fff; }
+  .sk  { color:var(--side); }
+  .s77 { font-size:7.722pt; }
+  .s85 { font-size:8.476pt; }
+  .s89 { font-size:8.946pt; }
+  .s94 { font-size:9.417pt; }
+  .b   { font-weight:bold; }
+  a    { color:inherit; text-decoration:none; }
+
+  .sh {
+    position:absolute; width:161.1pt; font-size:8.946pt; font-weight:bold; color:#fff;
+    line-height:12pt; padding-bottom:1.82pt; border-bottom:.75pt solid var(--rule);
+  }
+
+  /* main column */
+  .name { font-size:29.194pt; font-weight:bold; color:var(--navy); }
+  .role { font-size:12.243pt; font-weight:bold; color:var(--blue); }
+  .role .pipe { color:#7a8aa3; }
+  .uni  { font-size:8.946pt; color:var(--gray); }
+  .main h2 {
+    position:absolute; width:301.6pt; font-size:9.888pt; font-weight:bold; color:var(--navy);
+    line-height:12pt; padding-bottom:1.93pt; border-bottom:1.13pt solid var(--blue);
+  }
+  .body { font-size:9.041pt; color:var(--body); }
+  .body b { font-weight:bold; }
+  .pt   { font-size:11.301pt; font-weight:bold; color:var(--navy); }
+  .tag  { font-size:7.063pt; font-weight:bold; color:var(--blue); margin-left:7.5pt; line-height:1; }
+
+  @page { size:letter; margin:0; }
+  @media print {
+    html, body { background:#fff; }
+    .page { margin:0; box-shadow:none; zoom:1 !important; }
+    * { -webkit-print-color-adjust:exact; print-color-adjust:exact; }
+  }
+</style>
+</head>
+<body>
+<div class="page">
+  <div class="sidebar-bg"></div>
+  <div class="top-bar"></div>
+  <div class="photo-ring"><img src="profile.jpg" alt="Muhammad Abdullah"></div>
+
+  <aside class="sidebar">
+    <h3 class="sh" style="top:204.7pt">CONTACT</h3>
+    <div class="t s85 w" style="top:229.55pt;line-height:16.5pt;"><a href="mailto:abdullahsajid6974@gmail.com">abdullahsajid6974@gmail.com</a><br><a href="tel:+923448880854">+92 344 8880854</a><br>Mirpur, Azad Kashmir</div>
+    <div class="t s77 w" style="top:282.4pt;line-height:10.8pt;">GitHub: <a href="https://github.com/muhammadabdullah5052005-hu" target="_blank" rel="noopener">github.com/muhammadabdullah<br>5052005-hu</a></div>
+    <h3 class="sh" style="top:312.2pt">EDUCATION</h3>
+    <div class="t s94 b w" style="top:339.15pt;line-height:12.3pt;">BS Information Engineering &amp;<br>Technology</div>
+    <div class="t s85 w" style="top:366.9pt;line-height:11.8pt;">Mirpur University of Science and<br>Technology (MUST)</div>
+    <div class="t s89 b w" style="top:392.0pt;line-height:12pt;">2023 – 2027 (Expected)</div>
+    <h3 class="sh" style="top:412.05pt">TECHNICAL SKILLS</h3>
+    <div class="t s94 b w" style="top:439.45pt;line-height:12.3pt;">AI Automation &amp; Agents</div>
+    <div class="t s85 sk" style="top:454.05pt;line-height:11.8pt;">n8n (learning, applied in project); AI Agent<br>with OpenAI chat model; WhatsApp<br>Business Cloud API; event-triggered<br>pipelines</div>
+    <div class="t s94 b w" style="top:512.05pt;line-height:12.3pt;">Android App Development</div>
+    <div class="t s85 sk" style="top:526.55pt;line-height:11.8pt;">Kotlin, Android Studio, Android XML UI<br>(Material Components), Firebase<br>Authentication and Realtime Database<br>(learning, applied in project)</div>
+    <div class="t s94 b w" style="top:584.55pt;line-height:12.3pt;">Automation Design Practices</div>
+    <div class="t s85 sk" style="top:599.05pt;line-height:11.8pt;">Loop prevention, error handling,<br>conversation memory, secure credentials,<br>step-by-step testing</div>
+    <div class="t s94 b w" style="top:645.25pt;line-height:12.3pt;">Programming Foundations</div>
+    <div class="t s85 sk" style="top:659.85pt;line-height:11.8pt;">Python (beginner); programming<br>fundamentals; HTML and CSS (basic)</div>
+  </aside>
+
+  <main class="main">
+    <div class="t name" style="top:32.7pt;line-height:31.1pt;">MUHAMMAD<br>ABDULLAH</div>
+    <div class="t role" style="top:104.5pt;line-height:14pt;">AI Automation Intern <span class="pipe">|</span> Android Development Intern</div>
+    <div class="t uni" style="top:121.75pt;line-height:12.3pt;">BS Information Engineering &amp; Technology · Mirpur University of Science<br>and Technology</div>
+    <h2 style="top:157.45pt">PROFESSIONAL SUMMARY</h2>
+    <div class="t body" style="top:184.7pt;line-height:12.8pt;">Information Engineering student (expected 2027) building practical projects<br>in two areas: AI automation and Android app development. In AI<br>automation, I design n8n workflows where an AI agent receives an event,<br>writes a reply and acts through a business API, with safeguards like loop<br>prevention and error handling. In Android, I am building a role-based Kotlin<br>app with Firebase. Every project is planned and tested step by step.<br>Seeking an internship in either AI Automation or Android Development.</div>
+    <h2 style="top:284.3pt">PROJECTS</h2>
+    <div class="t pt" style="top:312.85pt;line-height:13.5pt;">JARVIS — AI Personal Assistant<span class="tag">CONCEPT / IN DEVELOPMENT</span></div>
+    <div class="t body" style="top:329.9pt;line-height:12.8pt;"><b>Goal:</b> Develop an intelligent personal assistant inspired by JARVIS,<br>combining conversational AI, voice interaction, and information retrieval.</div>
+    <div class="t body" style="top:359.3pt;line-height:12.8pt;"><b>Planned capabilities:</b> Voice input and spoken responses, wake-word<br>activation using “Jarvis”, AI conversations, and real-time search.</div>
+    <div class="t body" style="top:388.7pt;line-height:12.8pt;"><b>Technology direction:</b> ChatGPT 4o-mini for conversations, ElevenLabs<br>for voice output, and SearchApi for Google real-time search integration.</div>
+    <div class="t body" style="top:418.1pt;line-height:12.8pt;"><b>Focus:</b> Building an interactive assistant experience with a futuristic<br>interface and practical AI capabilities.</div>
+    <div class="t pt" style="top:460.55pt;line-height:13.5pt;">WhatsApp AI Reply Agent (n8n)<span class="tag">IN DEVELOPMENT</span></div>
+    <div class="t body" style="top:477.6pt;line-height:12.8pt;"><b>Goal:</b> Answer incoming WhatsApp messages instantly with an AI agent,<br>with no manual typing.</div>
+    <div class="t body" style="top:507.0pt;line-height:12.8pt;"><b>Architecture:</b> WhatsApp Trigger → AI Agent (OpenAI chat model) →<br>WhatsApp Business Cloud API reply.</div>
+    <div class="t body" style="top:536.4pt;line-height:12.8pt;"><b>My contribution:</b> Designed the flow and an eight-step, test-first plan,<br>including safeguards: ignoring delivery and read events to stop reply loops,<br>error handling and conversation memory. Created the workflow in n8n.</div>
+    <div class="t body" style="top:578.5pt;line-height:12.8pt;"><b>Status:</b> Meta WhatsApp API setup in progress; not yet live.</div>
+    <div class="t pt" style="top:608.15pt;line-height:13.5pt;">Blood Donation Android App<span class="tag">UNIVERSITY PROJECT · IN DEVELOPMENT</span></div>
+    <div class="t body" style="top:625.3pt;line-height:12.8pt;"><b>Goal:</b> Help patients find available donors of the right blood group faster.</div>
+    <div class="t body" style="top:641.8pt;line-height:12.8pt;"><b>Stack:</b> Kotlin, XML UI (Material Components), Firebase Authentication and<br>Realtime Database.</div>
+    <div class="t body" style="top:671.2pt;line-height:12.8pt;"><b>My contribution:</b> Designed role-based access (donor, patient, admin),<br>donor search by blood group and location, blood requests and history, plus<br>a privacy rule hiding contact details 30 days after a request closes.</div>
+    <div class="t body" style="top:713.4pt;line-height:12.8pt;"><b>Status:</b> In development; no released version yet.</div>
+  </main>
+</div>
+<script>
+  /* On small screens, shrink the whole page so it fits (design stays the same) */
+  function fit() {
+    var s = Math.min(1, window.innerWidth / (612 * 96 / 72 + 32));
+    document.documentElement.style.setProperty("--s", s);
+  }
+  fit(); window.addEventListener("resize", fit);
+</script>
+</body>
+</html>
